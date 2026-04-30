@@ -8,4 +8,4 @@ Public legal documents for [Ludite](https://testflight.apple.com/), an iOS app t
 
 ## Contact
 
-scotty@lasolasvc.com
+scottylefkowitz2@gmail.com

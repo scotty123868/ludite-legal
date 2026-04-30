@@ -6,7 +6,7 @@ Ludite is an iOS app that turns time spent with friends, phones-down, into a sma
 
 The plain-English summary: we collect the minimum needed to make the app work. We don't sell your data. We don't run ads. We don't profile you for advertisers. The friend graph stays small and tight by design.
 
-If you have questions or want to delete your account or data, email **scotty@lasolasvc.com**.
+If you have questions or want to delete your account or data, email **scottylefkowitz2@gmail.com**.
 
 ---
 
@@ -100,8 +100,8 @@ These services are bound by their own privacy policies and processing agreements
 
 ## Your choices and rights
 
-- **See what's stored.** Email scotty@lasolasvc.com and we will send you an export of your account data within 30 days.
-- **Delete your account.** Settings → Account → Delete account, or email scotty@lasolasvc.com. Deletion is permanent and removes your moments, friend graph, and address from the live database. Backups are purged within 30 days.
+- **See what's stored.** Email scottylefkowitz2@gmail.com and we will send you an export of your account data within 30 days.
+- **Delete your account.** Settings → Account → Delete account, or email scottylefkowitz2@gmail.com. Deletion is permanent and removes your moments, friend graph, and address from the live database. Backups are purged within 30 days.
 - **Stop the gift exchange.** Settings → remove mailing address. This stops you from being matched as either a recipient or a sender on future cycles, without deleting your account.
 - **Turn off notifications.** Settings → Notifications, or use the iOS system Settings.
 - **Turn off location.** Don't tag a moment with a location. Ludite does not track location continuously.
@@ -122,7 +122,7 @@ When you delete your account, all of the above are removed within 30 days.
 
 ## Children
 
-Ludite is not directed at children under 13 and we do not knowingly collect data from anyone under 13. If you believe a child has created an account, email scotty@lasolasvc.com and we will delete the account and any associated data.
+Ludite is not directed at children under 13 and we do not knowingly collect data from anyone under 13. If you believe a child has created an account, email scottylefkowitz2@gmail.com and we will delete the account and any associated data.
 
 ---
 
@@ -136,6 +136,6 @@ If we make a meaningful change, we'll update the effective date at the top and p
 
 Questions, deletion requests, data export requests, or anything else:
 
-**scotty@lasolasvc.com**
+**scottylefkowitz2@gmail.com**
 
 Ludite is built and maintained by Scott Lefkowitz, an individual developer. There is no large team here. Replies usually come within 48 hours.
